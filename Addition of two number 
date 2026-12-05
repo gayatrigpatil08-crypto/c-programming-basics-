@@ -18,7 +18,7 @@ int main()
     return 0;
 }
 
-
+output:
 Enter first number: 10
 Enter second number: 20
 Addition = 30
